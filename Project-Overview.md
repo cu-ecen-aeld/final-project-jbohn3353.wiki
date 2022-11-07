@@ -11,7 +11,7 @@ I was personally motivated to create this as I want to move away from needing an
 I plan to use buildroot for my build system.
 
 # Hardware Platform
-I plan on using the Raspberry Pi 3 for my hardware platform which I will try to source from the department but eventually acquire myself for future use. Build support for the hardware will be from the [course HW wiki](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support) as well as the general [buildroot documentation](https://buildroot.org/downloads/manual/manual.html).
+I plan on using a single Raspberry Pi 3 for my hardware platform which I will try to source from the department but eventually acquire myself for future use. Build support for the hardware will be from the [course HW wiki](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support) as well as the general [buildroot documentation](https://buildroot.org/downloads/manual/manual.html).
 
 # Open Source Projects Used
 - [buildroot](https://github.com/buildroot/buildroot) (obviously)
@@ -19,16 +19,16 @@ I plan on using the Raspberry Pi 3 for my hardware platform which I will try to 
 - [openssh](https://www.openssh.com/)
 
 # Previously Discussed Content
-- port forwarding
-- ssh
-- cronjobs
-- external buildroot packages
+- port forwarding - through the EC2 instance to connect the Rasp Pi and the client
+- SSH- in order to access and interact with the Rasp Pi
+- cronjobs - to repeatedly attempt to connect to the EC2 instance from the Rasp Pi (was originally used to run build.sh in the actions runner repo on startup)
+- external buildroot packages - for GPIO and SSH support
 
 # New Content
-- EC2/AWS
-- PWM servo control
-- wake on LAN
-- I2C sensing (temperature/humidity)
+- EC2/AWS - for static IP port forwarding
+- PWM servo control - for physical action in the remote workspace
+- wake on LAN - to turn on devices in the remote workspace
+- I2C sensing (temperature/humidity) - for sensing various parameters of the remote workspace
 
 # Shared Material
 I'm not planning to reuse work from other courses or from previous semesters of this course.
