@@ -39,5 +39,6 @@ Buildroot or Yocto Repository will be hosted at (https://github.com/cu-ecen-aeld
 
 Application (host) code will be hosted in a repository at (https://github.com/cu-ecen-aeld/final-project-jbohn3353-1)
 
-# Schedule Page
+# Links
 [Project Schedule](https://github.com/cu-ecen-aeld/final-project-jbohn3353/wiki/Project-Schedule)
+[Project Video](https://github.com/cu-ecen-aeld/final-project-jbohn3353/wiki/Project-Video-and-Conclusions)
