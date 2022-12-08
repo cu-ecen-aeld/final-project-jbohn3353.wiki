@@ -3,7 +3,7 @@
 This page provides an overview of James' contribution to the AESD Final Project: the Always-on Workbench Remote Access Point
 
 # Video Outline
-[TBD](https://drive.google.com/file/d/1a8mu-qC99brdP9mAbOmruWalTElswc82/view?usp=sharing)
+[Video](https://drive.google.com/file/d/1a8mu-qC99brdP9mAbOmruWalTElswc82/view?usp=sharing)
 
 The video demonstrates:
 * Functioning EC2 instance
