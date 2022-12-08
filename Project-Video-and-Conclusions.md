@@ -3,12 +3,12 @@
 This page provides an overview of James' contribution to the AESD Final Project: the Always-on Workbench Remote Access Point
 
 # Video Outline
-TBD
+[TBD](https://drive.google.com/file/d/1a8mu-qC99brdP9mAbOmruWalTElswc82/view?usp=sharing)
 
 The video demonstrates:
 * Functioning EC2 instance
 * Connection to target using port forwarding through the EC2 instance
-* Demonstration of Wake on LAN packets, showing that the computer was off and then on, and WoL packets are seen in Wireshark
+* Demonstration of Wake on LAN packets, WoL packets are seen in Wireshark
 * Demonstration of I2C capability w/ temp sensor
 * Demonstration of GPIO capability w/ LED
 * Breakdown of hardware setup
